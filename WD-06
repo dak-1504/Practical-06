@@ -1,0 +1,66 @@
+<html>
+<head>
+<title>GATE Registration Form</title>
+</head>
+<body bgcolor="AliceBlue">
+<h2>GATE Exam Registration Form</h2>
+<form>
+<fieldset>
+<legend>Personal Details</legend>
+Name:
+<input type="text" name="name" placeholder="Full Name"><br><br>
+Email:
+<input type="email" name="email" placeholder="xyz@gmail.com"><br><br>
+Mobile:
+<input type="text" name="mobile" placeholder="98********"><br><br>
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+</fieldset>
+<br>
+<fieldset>
+<legend>Educational Details</legend>
+College Name:
+<select>
+<option>NIT, Nagpur</option>
+<option>VIT, Nagpur</option>
+<option>JIT, Nagpur</option>
+<option>SBJIT, Nagpur</option>
+</select>
+Branch:
+<select>
+<option>Computer Science</option>
+<option>Mechanical</option>
+<option>Electrical</option>
+<option>Civil</option>
+</select>
+<br><br>
+Year:
+<select>
+<option>1st year</option>
+<option>2nd year</option>
+<option>3rd year</option>
+<option>Final Year</option>
+<option>Passed Out</option>
+</select>
+</fieldset>
+<br>
+<fieldset>
+<legend>Exam Preferences</legend>
+Exam Mode:<br>
+<input type="radio" name="mode"> Online  
+<input type="radio" name="mode"> Offline  
+<br><br>
+Preferred Subjects:<br>
+<input type="checkbox"> Data Structures<br>
+<input type="checkbox"> Algorithms<br>
+<input type="checkbox"> Operating System<br>
+<input type="checkbox"> Computer Networks<br>
+</fieldset>
+<br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</form>
+</body>
+</html>
